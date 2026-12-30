@@ -18,9 +18,6 @@ npm run preview
 
 ## Demo accounts
 
-- Demo user: `demo@todoapp.com` / `Demo@123`
-- Demo admin: `admin@todoapp.com` / `Admin@123`
-
 These are public demo credentials for this project only. Do not use real or reused passwords.
 
 ## GitHub Pages deployment
