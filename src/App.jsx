@@ -76,7 +76,7 @@ function Workspace({ auth, notify, prefs, setPrefs }) {
     <Ctx.Provider value={value}>
       <div className={`app ${admin ? 'is-admin ' : ''}${prefs.sidebarCollapsed ? 'mini-side' : ''}`}>
         <nav className={`side ${drawer ? 'open' : ''}`}>
-          <div className="brand"><img src="/favicon.svg" alt="" /><span>{admin ? 'Admin Panel' : 'Todo App'}</span></div>
+          <div className="brand"><img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /><span>{admin ? 'Admin Panel' : 'Todo App'}</span></div>
           {links.map(([to, label, Icon]) => <NavLink key={to} to={to} end={to === '/'} title={label}><Icon /><span>{label}</span></NavLink>)}
           <button className="icon collapse" aria-label="Collapse sidebar" onClick={() => setPrefs({ ...prefs, sidebarCollapsed: !prefs.sidebarCollapsed })}><FiSidebar /></button>
         </nav>

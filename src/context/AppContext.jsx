@@ -50,7 +50,7 @@ export function useWorkspace(userId) {
     setError('');
     try {
       const [t, p, c] = await Promise.all(['tasks', 'projects', 'categories'].map(async (n) => {
-        const res = await fetch(`/data/${n}.json`);
+        const res = await fetch(`${import.meta.env.BASE_URL}data/${n}.json`);
         if (!res.ok) throw new Error(`Could not load ${n}.json`);
         return res.json();
       }));
